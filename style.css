@@ -1,0 +1,440 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 20px;
+    font-size: 15px;
+}
+html {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0px;
+    padding: 0px;
+}
+.layar-dalam {
+    width: 1000px;
+    margin: auto;
+}
+.layar-penuh{
+    width: 100%;
+}
+nav {
+    z-index: 100;
+    color: #fff;
+    text-align: center;
+    position: fixed;
+    border-bottom: 1px solid #b1b1b1;
+    line-height: 60px;
+    width: 100%;
+    transition: background-color 0.5s ease;
+}
+nav.putih {
+    background-color: #fff;
+}
+nav .logo {
+    float: left;
+    position: relative;
+    line-height: 55px;
+    text-align: center;
+} 
+nav .logo img {
+    vertical-align: middle;
+    width: 120px;
+}
+nav .menu {
+    float: right;
+    height: 60px;
+    max-width: 600px;
+}
+
+nav .menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav .menu ul li {
+    list-style-type: none;
+    float: left;
+    line-height: 60px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-align: center;
+    padding: 0px 16px 0px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+header .intro {
+    z-index: 100;
+    color: #fff;
+    text-align: center;
+    position: relative;
+    top: 50%;
+}
+header .intro h3 {
+    font-size: 50px;
+    margin: 0;
+    padding: 0;
+}
+.tombol {
+    background-color: #662222;
+    height: 40px;
+    line-height: 42px;
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+    padding: 0px 20px 0px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+}
+
+header .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #662222;
+    opacity: 50%;
+    z-index: -1;
+}
+
+.tombol-menu {
+    position: absolute;
+    top: 1.7rem;
+    right: 1rem;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+}
+.tombol-menu .garis {
+    height: 3px;
+    background-color: #fff;
+}
+section {
+    padding: 50px 0px 50px 0px;
+}
+section h3 {
+    font-size: 30px;
+}
+section h3::after {
+    content: "";
+    border-bottom: 5px solid #662222;
+    width: 52px;
+    display: block;
+    margin: 20px auto;
+} 
+#aboutus,
+#team,
+#blog {
+    text-align: center;
+}
+section p.ringkasan {
+    font-style: italic;
+    font-size: 18px;
+    color: #ababaa;
+}
+section .konten-isi p {
+    font-style: normal;
+}
+nav.putih {
+    background-color: #662222;
+}
+section.abuabu {
+    background-color: #f5f6f6;
+}
+/* SUPPORT — versi rapi dan premium */
+.support {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.support div {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 12px;
+    width: 26%;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    border: 1px solid #e3e3e3;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.support div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.support img {
+    width: 100px; 
+    margin-bottom: 12px;
+}
+
+.support h6 {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #662222; /* warna tema Porsche */
+}
+
+.support p {
+    font-size: 14px;
+    color: #444;
+    margin-top: 8px;
+}
+section#gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+/* --- Container tiap gambar --- */
+section#gallery div {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* --- Style gambar --- */
+section#gallery div img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+
+section#gallery div img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.1);
+}
+
+
+section#gallery div::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #662222;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+}
+
+
+section#gallery div:active::after {
+    opacity: 0.4;
+}
+section.quote {
+    background: url('asset/background.jpeg') no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-style: italic;
+    padding: 100px;
+}
+/* Container tim */
+.tim {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* Setiap item tim jadi card */
+.tim > div {
+    width: 230px;
+    background: #fff;
+    padding: 25px 15px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.tim > div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+}
+
+/* Gambar bulat ukuran sama */
+.tim img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 auto 18px;
+}
+
+/* Nama */
+.tim h6 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+/* Country */
+.tim span {
+    font-size: 14px;
+    color: #777;
+}
+.blog {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+/* Card area */
+.blog .area {
+    width: 60%; /* ❗ lebih besar dari sebelumnya */
+    background: #fff;
+    border-radius: 22px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+    border: 1px solid #e5e5e5;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.blog .area:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+/* Gambar */
+.blog .area .gambar {
+    width: 50%;
+    height: 260px; /* ❗ lebih besar */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Text */
+.blog .area .text {
+    width: 50%;
+    padding: 30px; /* ❗ lebih besar dan lega */
+    display: flex;
+    align-items: center;
+}
+
+/* Artikel */
+.blog .area .text h4 {
+    margin: 0;
+    font-size: 26px; /* ❗ lebih besar */
+    font-weight: bold;
+    color: #662222;
+}
+
+.blog .area .text p {
+    margin-top: 12px;
+    color: #444;
+    font-size: 16px;
+    line-height: 1.5rem;
+}
+footer {
+    background-color: #662222; /* warna tema */
+    color: #ffffff;
+    padding: 50px 0;
+    margin-top: 60px;
+}
+
+footer .layar-dalam {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+footer .layar-dalam div {
+    width: 30%;
+}
+
+footer h5 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #ffffff;
+    position: relative;
+}
+
+/* Garis kecil aesthetic */
+footer h5::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: #ffffff;
+    margin-top: 6px;
+    border-radius: 5px;
+}
+
+footer p,
+footer div {
+    font-size: 15px;
+    line-height: 1.6rem;
+    color: #f5f5f5;
+}
+
+/* Hover efek halus untuk tiap kolom */
+footer .layar-dalam div:hover {
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+}
+
+@media screen and (max-width:991.98px) {
+    .layar-dalam {
+        width: 90%;
+    }
+    nav .menu ul {
+        display: none;
+        margin-top: 60px;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+    nav .menu ul li {
+        width: 100%;
+        border-bottom: 1px solid #ccc;
+        background-color: #fff;
+        line-height: 40px;
+    }
+    nav .menu ul li a {
+        color: #333;
+    }
+    .tombol-menu {
+        display: flex;
+    }
+}
+
+
+header .intro {
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+header .intro.hide {
+    opacity: 0;
+    transform: translateY(-20px);
+}
